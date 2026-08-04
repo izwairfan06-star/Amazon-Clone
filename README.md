@@ -1,7 +1,6 @@
 # Amazon Clone
 A responsive **Amazon Homepage Clone** built using **HTML5** and **CSS3**. This project recreates the look and feel of Amazon's landing page, including the navigation bar, search section, hero banner, product categories, and footer. It is designed to strengthen front-end development skills through layout design and responsive styling.
-## 🌐 Live Demo
-**https://amazon-clone-by-izwa.netlify.app/**
+
 ## 📸 Preview
 <img width="1875" height="673" alt="image" src="https://github.com/user-attachments/assets/b1f324ea-3159-4139-a20d-b2515d22cc02" />
 <img width="1872" height="701" alt="image" src="https://github.com/user-attachments/assets/76c1203a-0203-4ed1-ab6d-1a827aae26ef" />
